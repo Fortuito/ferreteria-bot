@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "question": "¿Qué es el fierro corrugado y para qué se utiliza?",
+    "answer": "El fierro corrugado es una varilla de acero con relieves que mejoran la adherencia al concreto. Se usa como refuerzo en columnas, vigas y losas."
+  },
+  {
+    "id": 2,
+    "question": "¿Qué cemento se recomienda para estructuras resistentes?",
+    "answer": "Para estructuras que requieren alta resistencia se recomienda el Cemento Portland Tipo I, por su durabilidad y desempeño en obras generales."
+  },
+  {
+    "id": 3,
+    "question": "¿Qué ventajas tiene la pintura látex en interiores?",
+    "answer": "La pintura látex tiene poco olor, se aplica con facilidad, seca rápido y permite limpiar las superficies sin dañar el acabado."
+  },
+  {
+    "id": 4,
+    "question": "¿Qué herramientas básicas necesito para trabajos domésticos?",
+    "answer": "Para trabajos domésticos, las herramientas básicas incluyen taladro, cinta métrica, brochas, llave ajustable, guantes de seguridad y destornilladores."
+  },
+  {
+    "id": 5,
+    "question": "¿Qué beneficios tiene un foco LED frente a un foco tradicional?",
+    "answer": "Los focos LED consumen menos energía, duran más y generan menos calor que los focos tradicionales."
+  },
+  {
+    "id": 6,
+    "question": "¿Qué información se necesita para registrar un pedido?",
+    "answer": "Para registrar un pedido se necesita el nombre completo, el número de celular, la dirección de entrega y la lista de productos solicitados."
+  },
+  {
+    "id": 7,
+    "question": "¿La ferretería ofrece entrega a domicilio o delivery?",
+    "answer": "Sí, la ferretería ofrece entrega a domicilio."
+  },
+  {
+    "id": 8,
+    "question": "¿Qué métodos de pago aceptan?",
+    "answer": "Aceptamos transferencias, Yape y Plin."
+  },
+  {
+    "id": 9,
+    "question": "¿Cuál es el horario de atención de lunes a sábado?",
+    "answer": "Atendemos de lunes a sábado, de 8:00 a. m. a 6:00 p. m."
+  },
+  {
+    "id": 10,
+    "question": "¿Atienden los domingos o feriados?",
+    "answer": "No atendemos domingos ni feriados."
+  },
+  {
+    "id": 11,
+    "question": "¿Puedo dejar una solicitud de pedido fuera del horario de atención?",
+    "answer": "Sí, puedes dejar tu solicitud de pedido. Será atendida en el siguiente horario hábil."
+  }
+]

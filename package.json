@@ -1,0 +1,24 @@
+{
+  "name": "ferreteria-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "db:migrate": "node --env-file-if-exists=.env scripts/migrate.js",
+    "db:seed": "node --env-file-if-exists=.env scripts/migrate.js --seed",
+    "faq:index": "node --env-file-if-exists=.env scripts/index-faqs.js",
+    "test": "node --test test/*.test.js",
+    "test:mysql": "node --env-file-if-exists=.env --test test/mysql.integration.js test/orders.integration.js",
+    "test:messenger": "node --env-file-if-exists=.env --test test/messenger.integration.js",
+    "demo": "node --env-file-if-exists=.env scripts/demo.js",
+    "demo:orders": "node --env-file-if-exists=.env scripts/demo-orders.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.22.0"
+  }
+}
